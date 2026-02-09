@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "taTVe8vZwA8eXsJCEHj6nyqOXsapK0opGU7PXusAW68=",
+  "Source": "grpcServer",
+  "BasePath": "_content/grpcServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "grpcServer\\wwwroot",
+      "Source": "grpcServer",
+      "ContentRoot": "C:\\Users\\Cagat\\Desktop\\gRPCFileStreaming\\grpcServer\\wwwroot\\",
+      "BasePath": "_content/grpcServer",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Cagat\\Desktop\\gRPCFileStreaming\\grpcServer\\wwwroot\\files\\Dota 2 2024.10.07 - 22.58.50.01.mp4",
+      "SourceId": "grpcServer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Cagat\\Desktop\\gRPCFileStreaming\\grpcServer\\wwwroot\\",
+      "BasePath": "_content/grpcServer",
+      "RelativePath": "files/Dota 2 2024.10.07 - 22.58.50.01#[.{fingerprint}]?.mp4",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "z5jgbt4vy3",
+      "Integrity": "+btx3bga2Ojm7CaaVSdhTZST4Si5vPu5dPJ5+pCrjZc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\Dota 2 2024.10.07 - 22.58.50.01.mp4"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "files/Dota 2 2024.10.07 - 22.58.50.01.mp4",
+      "AssetFile": "C:\\Users\\Cagat\\Desktop\\gRPCFileStreaming\\grpcServer\\wwwroot\\files\\Dota 2 2024.10.07 - 22.58.50.01.mp4",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "49060968"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "video/mp4"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+btx3bga2Ojm7CaaVSdhTZST4Si5vPu5dPJ5+pCrjZc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Feb 2026 10:31:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+btx3bga2Ojm7CaaVSdhTZST4Si5vPu5dPJ5+pCrjZc="
+        }
+      ]
+    },
+    {
+      "Route": "files/Dota 2 2024.10.07 - 22.58.50.01.z5jgbt4vy3.mp4",
+      "AssetFile": "C:\\Users\\Cagat\\Desktop\\gRPCFileStreaming\\grpcServer\\wwwroot\\files\\Dota 2 2024.10.07 - 22.58.50.01.mp4",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "49060968"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "video/mp4"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+btx3bga2Ojm7CaaVSdhTZST4Si5vPu5dPJ5+pCrjZc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 09 Feb 2026 10:31:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "z5jgbt4vy3"
+        },
+        {
+          "Name": "label",
+          "Value": "files/Dota 2 2024.10.07 - 22.58.50.01.mp4"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+btx3bga2Ojm7CaaVSdhTZST4Si5vPu5dPJ5+pCrjZc="
+        }
+      ]
+    }
+  ]
+}

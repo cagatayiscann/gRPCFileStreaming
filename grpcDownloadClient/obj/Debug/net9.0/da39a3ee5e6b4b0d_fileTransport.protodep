@@ -1,0 +1,3 @@
+obj\Debug\net9.0/FileTransport.cs \
+obj\Debug\net9.0/FileTransportGrpc.cs: C:/Users/Cagat/.nuget/packages/grpc.tools/2.78.0/build/native/include/google/protobuf/empty.proto\
+ fileTransport.proto
